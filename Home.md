@@ -1,2 +1,1 @@
 ![スクリーンショット 2022-04-30 234915](https://user-images.githubusercontent.com/99044060/166111523-1543496d-55bd-48ea-866a-609d77c1b448.png)
-![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/99044060/166704454-c3e8c17d-d696-42e6-b200-225955fc908a.gif)
